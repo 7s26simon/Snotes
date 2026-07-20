@@ -22,6 +22,8 @@ class NotesViewModel(app: Application) : AndroidViewModel(app) {
 
     fun moveToTrash(id: Long) = viewModelScope.launch { repo.moveToTrash(id) }
 
+    fun moveToTrash(ids: List<Long>) = viewModelScope.launch { repo.moveToTrash(ids) }
+
     fun restore(id: Long) = viewModelScope.launch { repo.restore(id) }
 
     fun deletePermanently(id: Long) = viewModelScope.launch { repo.deletePermanently(id) }

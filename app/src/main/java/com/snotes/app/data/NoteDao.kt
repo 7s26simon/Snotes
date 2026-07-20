@@ -34,6 +34,9 @@ interface NoteDao {
     @Query("UPDATE notes SET deletedAt = :deletedAt WHERE id = :id")
     suspend fun setDeletedAt(id: Long, deletedAt: Long?)
 
+    @Query("UPDATE notes SET deletedAt = :deletedAt WHERE id IN (:ids)")
+    suspend fun setDeletedAtForIds(ids: List<Long>, deletedAt: Long?)
+
     @Query("DELETE FROM notes WHERE id = :id")
     suspend fun deletePermanently(id: Long)
 

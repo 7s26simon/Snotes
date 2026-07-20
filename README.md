@@ -23,6 +23,8 @@ removal.
   Immediately, or after 1 / 2 / 5 / 10 minutes of inactivity.
 - **Biometric confirmation on delete** — moving a note to trash, permanently deleting,
   and emptying the trash each require a biometric/PIN confirmation.
+- **Multi-select delete** — long-press a note to start selecting, tap others to add,
+  or use **Select all**. Deleting the selection also requires a biometric confirmation.
 - **Trash bin** — deleting a note soft-deletes it. From Trash you can **restore** a note
   or **permanently delete** it (and "Empty trash" to purge everything).
 - **Screenshot / recents protection** — `FLAG_SECURE` blocks screenshots and hides note

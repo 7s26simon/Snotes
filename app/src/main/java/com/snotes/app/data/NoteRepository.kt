@@ -31,6 +31,12 @@ class NoteRepository private constructor(private val db: NoteDatabase) {
 
     suspend fun moveToTrash(id: Long) = dao.setDeletedAt(id, System.currentTimeMillis())
 
+    /** Moves several notes to the trash in one step. */
+    suspend fun moveToTrash(ids: List<Long>) {
+        if (ids.isEmpty()) return
+        dao.setDeletedAtForIds(ids, System.currentTimeMillis())
+    }
+
     suspend fun restore(id: Long) = dao.setDeletedAt(id, null)
 
     /**
