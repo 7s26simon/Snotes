@@ -1,0 +1,5 @@
+<resources>
+    <!-- Window background used before Compose draws. Overridden in values-night.
+         MainActivity also syncs this to the app's own dark-mode preference at runtime. -->
+    <color name="window_background">#FFFEF7FF</color>
+</resources>

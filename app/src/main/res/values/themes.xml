@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.Snotes" parent="android:Theme.Material.Light.NoActionBar">
+        <!-- Avoid a white window flashing through during navigation transitions. -->
+        <item name="android:windowBackground">@color/window_background</item>
+    </style>
+</resources>
