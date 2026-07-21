@@ -1,0 +1,19 @@
+Snotes is a privacy-focused notes app for Android. Everything stays on your device. The app requests no network permission at all, so your notes cannot leave the phone, and there are no accounts, no analytics, and no advertising.
+
+Notes are stored in a SQLCipher database encrypted with AES-256. The database passphrase is generated randomly on first launch and wrapped with an AES-256-GCM key held in the Android Keystore, using hardware-backed storage or StrongBox where the device supports it. Only the wrapped ciphertext is ever written to disk.
+
+Features
+
+* Rich text editing with bold, italic, headers, and bullet or numbered lists, stored as Markdown.
+* Undo support for recent edits.
+* Optional biometric app lock, with the device PIN, pattern, or password as a fallback so it works on phones without a fingerprint sensor.
+* Configurable auto-lock: re-lock immediately on leaving the app, or after 1, 2, 5, or 10 minutes of inactivity.
+* Biometric confirmation before any destructive action, including moving a note to trash, permanently deleting, and emptying the trash.
+* Trash bin, so a deleted note can be restored before it is purged.
+* Multi-select delete via long-press, with a select-all option.
+* Secure delete that overwrites a note's plaintext with random data, removes the row, then rebuilds the database file so no recoverable trace is left in free pages.
+* Screenshot and recents protection using FLAG_SECURE, which blocks screenshots and hides note content in the app switcher. A settings option can lift this for one minute after a biometric check.
+* Cloud backup and device transfer are disabled, so notes are not copied off the device by the system.
+* Dark mode toggle that follows the system theme until you set it explicitly.
+
+Snotes is free software released under the GNU General Public License version 3 or later. The full source is available in the project repository.

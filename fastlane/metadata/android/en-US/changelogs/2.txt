@@ -1,0 +1,1 @@
+* Added multi-select delete. Long-press a note to start selecting, tap others to add, or use Select all. Deleting a selection still requires a biometric confirmation.

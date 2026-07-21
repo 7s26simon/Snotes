@@ -1,0 +1,8 @@
+First release.
+
+* Rich text notes stored in a SQLCipher AES-256 database.
+* Database key wrapped by the Android Keystore.
+* Optional biometric app lock with configurable auto-lock.
+* Trash bin with restore, plus secure permanent delete.
+* Screenshot and recents protection, cloud backup disabled.
+* Dark mode toggle.
