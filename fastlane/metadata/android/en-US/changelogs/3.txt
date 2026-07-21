@@ -1,0 +1,2 @@
+* Snotes is now released under the GNU General Public License version 3 or later.
+* Fixed the bullet list icon so it mirrors correctly in right-to-left layouts.

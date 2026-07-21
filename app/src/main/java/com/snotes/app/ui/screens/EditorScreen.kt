@@ -16,12 +16,12 @@ import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.automirrored.filled.Redo
+import androidx.compose.material.icons.automirrored.filled.FormatListBulleted
 import androidx.compose.material.icons.automirrored.filled.Undo
 import androidx.compose.material.icons.filled.Check
 import androidx.compose.material.icons.filled.Delete
 import androidx.compose.material.icons.filled.FormatBold
 import androidx.compose.material.icons.filled.FormatItalic
-import androidx.compose.material.icons.filled.FormatListBulleted
 import androidx.compose.material.icons.filled.FormatListNumbered
 import androidx.compose.material.icons.filled.Title
 import androidx.compose.material3.ExperimentalMaterial3Api
@@ -322,7 +322,7 @@ private fun FormattingToolbar(rich: RichTextState) {
                 FormatToggle(
                     checked = rich.isUnorderedList,
                     onCheckedChange = { rich.toggleUnorderedList() },
-                    icon = { Icon(Icons.Filled.FormatListBulleted, contentDescription = "Bullet list") }
+                    icon = { Icon(Icons.AutoMirrored.Filled.FormatListBulleted, contentDescription = "Bullet list") }
                 )
                 FormatToggle(
                     checked = rich.isOrderedList,
